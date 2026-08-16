@@ -1,2 +1,3 @@
 build/
 task_runner
+*.o
